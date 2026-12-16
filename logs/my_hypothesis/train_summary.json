@@ -1,0 +1,12 @@
+{
+  "env_name": "PandaPickCube",
+  "exp_name": "my_hypothesis",
+  "device": "cuda:0",
+  "num_envs": 4096,
+  "max_iters": 501,
+  "save_interval": 50,
+  "seed": 1,
+  "learning_rate": 0.0005,
+  "env_overrides": {},
+  "train_seconds": 1480.6
+}

@@ -1,0 +1,34 @@
+{
+  "checkpoint": "/mnt/c/Users/Михаил/Downloads/ap-physicalai-1-all-lessons/ap-physicalai-1/logs/my_first_run/model_1000.pt",
+  "episodes": 10,
+  "baseline_sr": 1.0,
+  "rows": [
+    {
+      "name": "Эксп. 1 (in-domain)",
+      "params": "позиция куба из обучения",
+      "episodes": 10,
+      "successes": 10,
+      "grasps": 10,
+      "sr": 1.0,
+      "mean_reward": 1424.01
+    },
+    {
+      "name": "Эксп. 2 (сдвиг куба)",
+      "params": "cube_x=0.06, cube_y=0.04",
+      "episodes": 10,
+      "successes": 0,
+      "grasps": 0,
+      "sr": 0.0,
+      "mean_reward": 266.31
+    },
+    {
+      "name": "Эксп. 3 (шум)",
+      "params": "obs_noise=0.02",
+      "episodes": 10,
+      "successes": 4,
+      "grasps": 7,
+      "sr": 0.4,
+      "mean_reward": 809.66
+    }
+  ]
+}

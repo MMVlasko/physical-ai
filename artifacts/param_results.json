@@ -1,0 +1,73 @@
+{
+  "train_iters": 501,
+  "num_envs": 64,
+  "episodes": 10,
+  "baseline_sr": 0.1,
+  "rows": [
+    {
+      "exp_name": "baseline",
+      "change": "-",
+      "checkpoint": "logs/baseline/model_500.pt",
+      "episodes": 10,
+      "successes": 1,
+      "grasps": 10,
+      "grasp_rate": 1.0,
+      "sr": 0.1,
+      "mean_reward": 1210.48,
+      "train_seconds": 2463.4,
+      "status": "ok"
+    },
+    {
+      "exp_name": "num_envs_2048",
+      "change": "num_envs: 64 -> 2048",
+      "checkpoint": "logs/num_envs_2048/model_500.pt",
+      "episodes": 10,
+      "successes": 0,
+      "grasps": 0,
+      "grasp_rate": 0.0,
+      "sr": 0.0,
+      "mean_reward": 699.01,
+      "train_seconds": 1314.5,
+      "status": "ok"
+    },
+    {
+      "exp_name": "max_iters_250",
+      "change": "max_iters: 501 -> 250",
+      "checkpoint": "logs/max_iters_250/model_249.pt",
+      "episodes": 10,
+      "successes": 0,
+      "grasps": 0,
+      "grasp_rate": 0.0,
+      "sr": 0.0,
+      "mean_reward": 730.95,
+      "train_seconds": 1221.8,
+      "status": "ok"
+    },
+    {
+      "exp_name": "box_target_strong",
+      "change": "вес награды box_target: 1.0 -> 40.0",
+      "checkpoint": "logs/box_target_strong/model_500.pt",
+      "episodes": 10,
+      "successes": 0,
+      "grasps": 0,
+      "grasp_rate": 0.0,
+      "sr": 0.0,
+      "mean_reward": 517.21,
+      "train_seconds": 2341.7,
+      "status": "ok"
+    },
+    {
+      "exp_name": "qpos_strong",
+      "change": "вес награды robot_target_qpos: 1.0 -> 30.0",
+      "checkpoint": "logs/qpos_strong/model_500.pt",
+      "episodes": 10,
+      "successes": 0,
+      "grasps": 0,
+      "grasp_rate": 0.0,
+      "sr": 0.0,
+      "mean_reward": 106.99,
+      "train_seconds": 2076.9,
+      "status": "ok"
+    }
+  ]
+}

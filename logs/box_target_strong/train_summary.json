@@ -1,0 +1,14 @@
+{
+  "env_name": "PandaPickCube",
+  "exp_name": "box_target_strong",
+  "device": "cuda:0",
+  "num_envs": 4096,
+  "max_iters": 501,
+  "save_interval": 50,
+  "seed": 1,
+  "learning_rate": 0.001,
+  "env_overrides": {
+    "reward_config.scales.box_target": 40.0
+  },
+  "train_seconds": 2341.7
+}

@@ -1,0 +1,26 @@
+==============================================================
+  Проверка окружения Physical AI (PandaPickCube)
+==============================================================
+Python                           3.12.3
+Платформа                        Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39
+MUJOCO_GL                        <не задан>
+TMPDIR                           <по умолчанию>
+Свободно на /                    907.4 GiB
+nvidia-smi                       нет
+--------------------------------------------------------------
+mujoco                           3.5.0
+mujoco-mjx                       3.5.0
+playground                       0.1.0
+rsl-rl-lib                       6.1.0
+jax                              0.12.1
+jaxlib                           0.12.1
+numpy                            2.2.6
+torch                            2.15.0
+imageio                          2.37.3
+tensorboard                      2.22.0
+--------------------------------------------------------------
+torch.cuda.is_available()        False
+jax.devices()                    [CpuDevice(id=0)]
+--------------------------------------------------------------
+Среда PandaPickCube              observation_size=66, action_size=8, episode_length=150
+reset/step                       OK, reward=0.6501 (103.2 с)

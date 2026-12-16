@@ -1,0 +1,54 @@
+Чекпоинт: /mnt/c/Users/Михаил/Downloads/ap-physicalai-1-all-lessons/ap-physicalai-1/logs/my_first_run/model_1000.pt
+obs_shape: 66
+JITing reset and step
+Done JITing reset and step
+cfg={'algorithm': {'class_name': 'PPO', 'clip_param': 0.2, 'desired_kl': 0.01, 'entropy_coef': 0.01, 'gamma': 0.97, 'lam': 0.95, 'learning_rate': 0.001, 'max_grad_norm': 1.0, 'num_learning_epochs': 4, 'num_mini_batches': 8, 'schedule': 'adaptive', 'use_clipped_value_loss': True, 'value_loss_coef': 1.0}, 'checkpoint': -1, 'empirical_normalization': True, 'experiment_name': 'test', 'load_run': '-1', 'max_iterations': 100000, 'num_steps_per_env': 40, 'policy': {'activation': 'elu', 'actor_hidden_dims': [512, 256, 128], 'class_name': 'ActorCritic', 'critic_hidden_dims': [512, 256, 128], 'init_noise_std': 1.0}, 'resume': False, 'resume_path': None, 'run_name': '', 'runner_class_name': 'OnPolicyRunner', 'save_interval': 50, 'seed': 1}
+cfg={'algorithm': {'class_name': 'PPO', 'clip_param': 0.2, 'desired_kl': 0.01, 'entropy_coef': 0.01, 'gamma': 0.97, 'lam': 0.95, 'learning_rate': 0.001, 'max_grad_norm': 1.0, 'num_learning_epochs': 4, 'num_mini_batches': 8, 'schedule': 'adaptive', 'use_clipped_value_loss': True, 'value_loss_coef': 1.0}, 'checkpoint': -1, 'empirical_normalization': True, 'experiment_name': 'test', 'load_run': '-1', 'max_iterations': 100000, 'num_steps_per_env': 40, 'resume': False, 'resume_path': None, 'run_name': '', 'runner_class_name': 'OnPolicyRunner', 'save_interval': 50, 'seed': 1, 'actor': {'class_name': 'rsl_rl.models.mlp_model.MLPModel', 'hidden_dims': [512, 256, 128], 'activation': 'elu', 'distribution_cfg': {'class_name': 'rsl_rl.modules.distribution.GaussianDistribution', 'init_std': 1.0}}, 'critic': {'class_name': 'rsl_rl.models.mlp_model.MLPModel', 'hidden_dims': [512, 256, 128], 'activation': 'elu'}, 'obs_groups': {'actor': ['state'], 'critic': ['state']}}
+--------------------------------------------------------------------------------
+Resolved observation sets: 
+	 actor :  ['state']
+	 critic :  ['state']
+--------------------------------------------------------------------------------
+Actor Model: MLPModel(
+  (obs_normalizer): Identity()
+  (distribution): GaussianDistribution()
+  (mlp): MLP(
+    (0): Linear(in_features=66, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=8, bias=True)
+  )
+)
+Critic Model: MLPModel(
+  (obs_normalizer): Identity()
+  (mlp): MLP(
+    (0): Linear(in_features=66, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+Эпизодов: 10 | cube_x=None cube_y=None obs_noise=0.0
+
+  Эпизод 1/10: reward=1481.02 захват=ДА успех=ДА (до цели 0.010 м)
+  Эпизод 2/10: reward=1581.27 захват=ДА успех=ДА (до цели 0.006 м)
+  Эпизод 3/10: reward= 563.48 захват=ДА успех=ДА (до цели 0.007 м)
+  Эпизод 4/10: reward=1287.45 захват=ДА успех=ДА (до цели 0.022 м)
+  Эпизод 5/10: reward=1597.22 захват=ДА успех=ДА (до цели 0.007 м)
+  Эпизод 6/10: reward=1629.78 захват=ДА успех=ДА (до цели 0.007 м)
+  Эпизод 7/10: reward=1520.63 захват=ДА успех=ДА (до цели 0.005 м)
+  Эпизод 8/10: reward=1407.29 захват=ДА успех=ДА (до цели 0.009 м)
+  Эпизод 9/10: reward=1557.44 захват=ДА успех=ДА (до цели 0.009 м)
+  Эпизод 10/10: reward=1614.52 захват=ДА успех=ДА (до цели 0.002 м)
+
+Итого: захватов 10/10, success rate = 10/10 (100%), средняя награда 1424.01
+RESULT_JSON {"checkpoint": "/mnt/c/Users/Михаил/Downloads/ap-physicalai-1-all-lessons/ap-physicalai-1/logs/my_first_run/model_1000.pt", "episodes": 10, "successes": 10, "grasps": 10, "success_rate": 1.0, "grasp_rate": 1.0, "mean_reward": 1424.01, "cube_x": null, "cube_y": null, "obs_noise": 0.0, "wall_seconds": 35.7, "per_episode": [{"episode": 1, "reward": 1481.019, "grasped": true, "success": true, "final_pos_err": 0.0103}, {"episode": 2, "reward": 1581.274, "grasped": true, "success": true, "final_pos_err": 0.0064}, {"episode": 3, "reward": 563.479, "grasped": true, "success": true, "final_pos_err": 0.0066}, {"episode": 4, "reward": 1287.453, "grasped": true, "success": true, "final_pos_err": 0.0216}, {"episode": 5, "reward": 1597.218, "grasped": true, "success": true, "final_pos_err": 0.0074}, {"episode": 6, "reward": 1629.782, "grasped": true, "success": true, "final_pos_err": 0.0069}, {"episode": 7, "reward": 1520.627, "grasped": true, "success": true, "final_pos_err": 0.0048}, {"episode": 8, "reward": 1407.286, "grasped": true, "success": true, "final_pos_err": 0.0089}, {"episode": 9, "reward": 1557.438, "grasped": true, "success": true, "final_pos_err": 0.0086}, {"episode": 10, "reward": 1614.519, "grasped": true, "success": true, "final_pos_err": 0.0023}]}
+An NVIDIA GPU may be present on this machine, but a CUDA-enabled jaxlib is not installed. Falling back to cpu.
+/mnt/c/Users/Михаил/Desktop/ap-physicalai-1/venv/lib/python3.12/site-packages/jax/_src/core.py:636: RuntimeWarning: overflow encountered in cast
+  c_arg = dtypes.canonicalize_value(arg)

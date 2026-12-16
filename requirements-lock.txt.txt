@@ -1,0 +1,14 @@
+# Проверенная связка (Linux, Python 3.13).
+# mujoco_menagerie (модели роботов) скачивается автоматически при первом registry.load().
+mujoco==3.5.0
+mujoco-mjx==3.5.0
+playground[learning]==0.1.0
+rsl-rl-lib==6.1.0
+numpy==2.2.6
+jax==0.12.1
+jaxlib==0.12.1
+imageio[ffmpeg]==2.37.3
+# torch ставится отдельно под платформу:
+#   CPU:  pip install torch --index-url https://download.pytorch.org/whl/cpu
+#   CUDA: pip install torch --index-url https://download.pytorch.org/whl/cu124
+# ВНИМАНИЕ: rsl-rl-lib 3.0.x несовместим с config.py (KeyError: 'policy').

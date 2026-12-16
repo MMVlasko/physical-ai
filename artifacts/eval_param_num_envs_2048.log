@@ -1,0 +1,55 @@
+Чекпоинт: /content/physical-ai/logs/num_envs_2048/model_500.pt
+Device -- cuda:0
+Key device -- {CudaDevice(id=0)}
+obs_shape: 66
+JITing reset and step
+Done JITing reset and step
+cfg={'algorithm': {'class_name': 'PPO', 'clip_param': 0.2, 'desired_kl': 0.01, 'entropy_coef': 0.01, 'gamma': 0.97, 'lam': 0.95, 'learning_rate': 0.001, 'max_grad_norm': 1.0, 'num_learning_epochs': 4, 'num_mini_batches': 8, 'schedule': 'adaptive', 'use_clipped_value_loss': True, 'value_loss_coef': 1.0}, 'checkpoint': -1, 'empirical_normalization': True, 'experiment_name': 'test', 'load_run': '-1', 'max_iterations': 100000, 'num_steps_per_env': 40, 'policy': {'activation': 'elu', 'actor_hidden_dims': [512, 256, 128], 'class_name': 'ActorCritic', 'critic_hidden_dims': [512, 256, 128], 'init_noise_std': 1.0}, 'resume': False, 'resume_path': None, 'run_name': '', 'runner_class_name': 'OnPolicyRunner', 'save_interval': 50, 'seed': 1}
+cfg={'algorithm': {'class_name': 'PPO', 'clip_param': 0.2, 'desired_kl': 0.01, 'entropy_coef': 0.01, 'gamma': 0.97, 'lam': 0.95, 'learning_rate': 0.001, 'max_grad_norm': 1.0, 'num_learning_epochs': 4, 'num_mini_batches': 8, 'schedule': 'adaptive', 'use_clipped_value_loss': True, 'value_loss_coef': 1.0}, 'checkpoint': -1, 'empirical_normalization': True, 'experiment_name': 'test', 'load_run': '-1', 'max_iterations': 100000, 'num_steps_per_env': 40, 'resume': False, 'resume_path': None, 'run_name': '', 'runner_class_name': 'OnPolicyRunner', 'save_interval': 50, 'seed': 1, 'actor': {'class_name': 'rsl_rl.models.mlp_model.MLPModel', 'hidden_dims': [512, 256, 128], 'activation': 'elu', 'distribution_cfg': {'class_name': 'rsl_rl.modules.distribution.GaussianDistribution', 'init_std': 1.0}}, 'critic': {'class_name': 'rsl_rl.models.mlp_model.MLPModel', 'hidden_dims': [512, 256, 128], 'activation': 'elu'}, 'obs_groups': {'actor': ['state'], 'critic': ['state']}}
+--------------------------------------------------------------------------------
+Resolved observation sets: 
+	 actor :  ['state']
+	 critic :  ['state']
+--------------------------------------------------------------------------------
+Actor Model: MLPModel(
+  (obs_normalizer): Identity()
+  (distribution): GaussianDistribution()
+  (mlp): MLP(
+    (0): Linear(in_features=66, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=8, bias=True)
+  )
+)
+Critic Model: MLPModel(
+  (obs_normalizer): Identity()
+  (mlp): MLP(
+    (0): Linear(in_features=66, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+Эпизодов: 10 | cube_x=None cube_y=None obs_noise=0.0
+
+  Эпизод 1/10: reward= 829.83 захват=нет успех=нет (до цели 0.228 м)
+  Эпизод 2/10: reward= 680.57 захват=нет успех=нет (до цели 0.387 м)
+  Эпизод 3/10: reward= 647.35 захват=нет успех=нет (до цели 0.425 м)
+  Эпизод 4/10: reward= 697.25 захват=нет успех=нет (до цели 0.373 м)
+  Эпизод 5/10: reward= 677.07 захват=нет успех=нет (до цели 0.397 м)
+  Эпизод 6/10: reward= 744.57 захват=нет успех=нет (до цели 0.298 м)
+  Эпизод 7/10: reward= 680.71 захват=нет успех=нет (до цели 0.363 м)
+  Эпизод 8/10: reward= 664.50 захват=нет успех=нет (до цели 0.436 м)
+  Эпизод 9/10: reward= 689.91 захват=нет успех=нет (до цели 0.389 м)
+  Эпизод 10/10: reward= 678.33 захват=нет успех=нет (до цели 0.384 м)
+
+Итого: захватов 0/10, success rate = 0/10 (0%), средняя награда 699.01
+RESULT_JSON {"checkpoint": "/content/physical-ai/logs/num_envs_2048/model_500.pt", "episodes": 10, "successes": 0, "grasps": 0, "success_rate": 0.0, "grasp_rate": 0.0, "mean_reward": 699.01, "cube_x": null, "cube_y": null, "obs_noise": 0.0, "wall_seconds": 79.0, "per_episode": [{"episode": 1, "reward": 829.828, "grasped": false, "success": false, "final_pos_err": 0.2283}, {"episode": 2, "reward": 680.573, "grasped": false, "success": false, "final_pos_err": 0.3869}, {"episode": 3, "reward": 647.348, "grasped": false, "success": false, "final_pos_err": 0.4247}, {"episode": 4, "reward": 697.247, "grasped": false, "success": false, "final_pos_err": 0.3733}, {"episode": 5, "reward": 677.071, "grasped": false, "success": false, "final_pos_err": 0.3969}, {"episode": 6, "reward": 744.565, "grasped": false, "success": false, "final_pos_err": 0.2983}, {"episode": 7, "reward": 680.712, "grasped": false, "success": false, "final_pos_err": 0.3633}, {"episode": 8, "reward": 664.502, "grasped": false, "success": false, "final_pos_err": 0.4356}, {"episode": 9, "reward": 689.914, "grasped": false, "success": false, "final_pos_err": 0.3887}, {"episode": 10, "reward": 678.334, "grasped": false, "success": false, "final_pos_err": 0.3836}]}
+/usr/local/lib/python3.13/dist-packages/jax/_src/core.py:636: RuntimeWarning: overflow encountered in cast
+  c_arg = dtypes.canonicalize_value(arg)

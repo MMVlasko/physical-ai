@@ -1,0 +1,14 @@
+{
+  "env_name": "PandaPickCube",
+  "exp_name": "qpos_strong",
+  "device": "cuda:0",
+  "num_envs": 4096,
+  "max_iters": 501,
+  "save_interval": 50,
+  "seed": 1,
+  "learning_rate": 0.001,
+  "env_overrides": {
+    "reward_config.scales.robot_target_qpos": 30.0
+  },
+  "train_seconds": 2076.9
+}
