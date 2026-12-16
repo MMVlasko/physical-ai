@@ -22,3 +22,4 @@ bash scripts/run_all.sh                       # уроки 2–8 подряд
 ```
 
 Внутри контейнера рабочий каталог `/workspace`, вход - <http://localhost:6080/vnc.html>.
+Результаты - [REPORT.md](REPORT.md).
